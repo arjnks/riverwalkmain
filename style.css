@@ -405,18 +405,16 @@ header.solid .links a.active{color:var(--brass);}
 @media (max-width:1120px){ .links{gap:22px;} .links a{font-size:0.8rem;} }
 
 .brand-logo {
-    height: 54px;
+  height: 72px;
   width: auto;
-  filter: invert(1) brightness(200%);
-  transition: filter 0.4s ease, height 0.4s ease, margin 0.4s ease;
-  margin-top: 12px;
+  transition: height 0.3s ease;
+  margin-top: 0;
+  display: block;
 }
 header.solid .brand-logo {
-    filter: invert(0);
-    height: 40px;
-  margin-top: 0;
+  height: 52px;
 }
-@media (max-width:520px){ .brand-logo{height: 44px;} header.solid .brand-logo{height: 36px;} }
+@media (max-width:520px){ .brand-logo{height: 56px;} header.solid .brand-logo{height: 44px;} }
 
 /* ---------- Reveal Animations ---------- */
 .reveal {
