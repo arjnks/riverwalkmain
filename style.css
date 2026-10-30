@@ -55,14 +55,14 @@
   /* ---------- nav ---------- */
   header{
     position:fixed; top:0; left:0; right:0; z-index:100;
-    padding:22px 0;
+    padding:16px 0;
     transition:background .4s ease, padding .4s ease, box-shadow .4s ease;
   }
   header .wrap{display:flex; align-items:center; justify-content:space-between;}
   header.solid{
     background:rgba(255,255,255,0.96);
     backdrop-filter:blur(6px);
-    padding:14px 0;
+    padding:10px 0;
     box-shadow:0 1px 0 var(--line);
   }
   .brand{display:flex; align-items:center; gap:12px; font-family:'Playfair Display',serif; font-size:1.72rem; font-weight:500; color:#fff; letter-spacing:.01em;}
@@ -405,16 +405,19 @@ header.solid .links a.active{color:var(--brass);}
 @media (max-width:1120px){ .links{gap:22px;} .links a{font-size:0.8rem;} }
 
 .brand-logo {
-  height: 72px;
+  height: 90px;
   width: auto;
   transition: height 0.3s ease;
   margin-top: 0;
   display: block;
 }
 header.solid .brand-logo {
-  height: 52px;
+  height: 62px;
 }
-@media (max-width:520px){ .brand-logo{height: 56px;} header.solid .brand-logo{height: 44px;} }
+footer .brand-logo {
+  height: 96px;
+}
+@media (max-width:520px){ .brand-logo{height: 70px;} header.solid .brand-logo{height: 52px;} }
 
 /* ---------- Reveal Animations ---------- */
 .reveal {
