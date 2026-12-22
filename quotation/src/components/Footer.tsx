@@ -58,7 +58,7 @@ export const Footer = () => {
         
         <div>
           <a 
-            href="https://wa.me/917736728416" 
+            href="https://wa.me/918593919191" 
             target="_blank" 
             rel="noreferrer" 
             className="footer-button schematic-box"

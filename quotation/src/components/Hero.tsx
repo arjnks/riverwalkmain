@@ -33,7 +33,7 @@ export const Hero = () => {
             <p className="hero-text">
               SYS.ARCHITECT: ARJUN S.
               <br/>
-              CONTACT.NODE: +91 7736728416
+              CONTACT.NODE: +91 8593919191
             </p>
           </div>
         </div>
